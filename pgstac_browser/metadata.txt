@@ -1,0 +1,15 @@
+[general]
+name=pgSTAC Browser
+qgisMinimumVersion=3.22
+description=Busca itens e carrega assets STAC direto de um banco pgSTAC (PostgreSQL), sem STAC API.
+about=Busca no catálogo pgSTAC (tabela pgstac.items) pela área desenhada no mapa (polígono ou ponto), pela seleção de uma camada ou pela extensão do mapa, além de coleção, período, nuvens e id. Mostra os contornos dos resultados no mapa, reidrata os itens e carrega os assets como camadas pelo GDAL (MinIO via /vsis3/, HTTP via /vsicurl/). Abre PDFs e documentos. Sem dependências Python externas.
+version=0.5.3
+author=Gabriel (IGC)
+email=
+tracker=
+repository=
+tags=stac,pgstac,postgresql,raster,cog,catalog
+category=Database
+icon=icon.svg
+experimental=True
+deprecated=False
